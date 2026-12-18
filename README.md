@@ -1,0 +1,14 @@
+# iziker-bookings
+
+bookings.iziker.com: bookings web app
+
+**Live:** https://bookings.iziker.com (Cloudflare Worker iziker-bookings)
+
+## Structure
+- `site/`: everything that gets published (open `site/index.html` in a browser to preview)
+- `.github/`: CI/CD workflows, Dependabot and the pull request template
+- `CONTRIBUTING.md`: branch workflow and rollback
+
+## Branches
+`main` is production, `develop` is integration, and every change starts on its own `feature/…` or `fix/…` branch.
+See [CONTRIBUTING.md](CONTRIBUTING.md).
