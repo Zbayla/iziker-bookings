@@ -1,5 +1,5 @@
 // Offline shell. Bump VERSION whenever index.html or config.js changes.
-const VERSION = 'iziker-v14';
+const VERSION = 'iziker-v15';
 const FILES = ['./', 'index.html', 'manifest.webmanifest', 'config.js', 'icon-192.png', 'icon-512.png', 'icon.svg'];
 
 self.addEventListener('install', (event) => {
